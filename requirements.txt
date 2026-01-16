@@ -1,0 +1,13 @@
+# Upstox API Configuration Dependencies
+python-dotenv>=1.0.0
+
+# Trading Bot Dependencies
+psycopg2-binary>=2.9.0
+pandas>=1.5.0
+numpy>=1.21.0
+matplotlib>=3.5.0
+
+# Optional: For advanced analytics
+# seaborn>=0.11.0
+# plotly>=5.0.0
+# jupyter>=1.0.0
